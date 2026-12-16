@@ -329,7 +329,7 @@ POSTS = [
    "paras": ["Sur le test de 5 min, l'écart entre les deux conditions n'est pas significatif."]},
   {"type": "quote", "kicker": "Témoignage · haut niveau",
    "quote": "Chez Pogačar, l'apport visé en course tourne autour de 110 à 120 g de glucides par heure.",
-   "who": "Jeroen Swart", "role": "Responsable de la performance, UAE Team Emirates. Propos rapportés par Cyclingnews, 11 décembre 2024. Paraphrase."},
+   "who": "Jeroen Swart", "role": "Responsable de la performance, UAE Team Emirates. Propos rapportés par Cyclingnews, 11 décembre 2024, dans l'article consacré à la préparation de Pogačar. Paraphrase."},
   {"type": "list", "kicker": "En pratique", "title": "Ce qu'on<br>en fait", "items": [
     ("Selon la durée", "Moins d'apport sur une sortie courte, plus sur les longues et en course."),
     ("Monter par paliers", "On entraîne l'intestin en sortie longue avant de viser 90 g/h ou plus en course."),
@@ -338,7 +338,7 @@ POSTS = [
     "Morton J.P., Fell J.M., Gonzalez J.T., Hearris M.A., Podlogar T., Pugh J.N., Wallis G.A. From Metabolism to Medals: Contemporary Perspectives and Revisiting Carbohydrate Guidelines for Fueling Endurance Athletes During Exercise. J. Nutr. 2026:101442. doi:10.1016/j.tjnut.2026.101442",
     "Dudley-Rode H., Zinn C., Plews D.J., Charoensap T., Maunder E. Carbohydrate Ingestion During Prolonged Exercise Blunts the Reduction in Power Output at the Moderate-to-Heavy Intensity Transition. Eur. J. Appl. Physiol. 2024;125(5):1349–1359. doi:10.1007/s00421-024-05687-w",
     "§Témoignage",
-    "Cyclingnews, « I think that he can still improve a little bit », 11 décembre 2024."]},
+    "Cyclingnews, « I think that he can still improve a little bit », 11 décembre 2024 (article où s'expriment Javier Sola et Jeroen Swart ; ici, propos de J. Swart)."]},
   {"type": "end", "line": "Chez WAN, le plan de ravitaillement s'entraîne comme une séance.", "cta": END_CTA},
  ]},
 {
